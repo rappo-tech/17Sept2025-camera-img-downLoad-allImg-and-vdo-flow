@@ -8,8 +8,14 @@ open file.  play video, pause vdo,progress bar,drag the vdo,
 total vdo duration 
 
 ALL APIs USED :-
-naviagator.mediadevices.getUserMedia()
-mediaStreaming()
+naviagator.mediadevices.getUserMedia(),htmlVideoelement,
+htmlcanvassElement,
+canvas.getContext('2d'),
+canvas.current.width===video.videoWidth, 
+canvas.current.height===video.videoHeight, 
+canvas.drawImg(vidoeRef.current,0,0), 
+toblob(canvas.drawImg),
+mediaStreaming(),
 mediaRecorder()
 new Blob[]
 a.href,a.download(),
